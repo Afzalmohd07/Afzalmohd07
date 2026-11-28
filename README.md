@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohd Afzal 👋
 
-<!--
-**Afzalmohd07/Afzalmohd07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student at K.R. Mangalam University, learning to build software.
 
-Here are some ideas to get you started:
+## Skills
+| Area | Skills |
+|------|--------|
+| Operating systems | Linux (Ubuntu), command line |
+| Scripting | Bash |
+| Version control | Git, GitHub |
+| Web and APIs | REST APIs, curl, jq, HTML/CSS |
+| Documentation | Markdown |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [DeveloperPortfolio](https://github.com/Afzalmohd07/DeveloperPortfolio): Linux, shell scripts, API work and a career roadmap in one repo
+- [Portfolio website](https://afzalmohd07.github.io/DeveloperPortfolio)
+
+## Connect
+- [LinkedIn](https://www.linkedin.com/in/mohd-afzal-a38b34430/)
